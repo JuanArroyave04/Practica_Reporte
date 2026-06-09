@@ -1,0 +1,421 @@
+fecha,finca,producto,cantidad,unidad,zona,observacion
+2026-04-01,Santa Rita,huevos,143,unidades,oriente,registro revisado
+2026-04-02,El Progreso,huevos,21,unidades,occidente,baja produccion
+2026-04-03,El Progreso,maiz,85,kilos,oriente,baja produccion
+2026-04-04,Santa Rita,maiz,388,kilos,oriente,normal
+2026-04-05,El Progreso,yuca,50,kilos,sur,
+2026-04-06,El Porvenir,leche,77,litros,occidente,
+2026-04-07,El Porvenir,yuca,102,kilos,oriente,baja produccion
+2026-04-08,Santa Rita,huevos,42,unidades,oriente,registro revisado
+2026-04-09,La Pradera,maiz,368,kilos,oriente,
+2026-04-10,La Esperanza,yuca,66,kilos,norte,
+2026-04-11,Santa Rita,maiz,330,kilos,sur,baja produccion
+2026-04-12,Santa Rita,yuca,162,kilos,occidente,normal
+2026-04-13,El Progreso,huevos,23,unidades,occidente,registro revisado
+2026-04-14,La Esperanza,huevos,51,unidades,occidente,
+2026-04-15,La Esperanza,huevos,25,unidades,sur,lluvia
+2026-04-16,La Pradera,yuca,53,kilos,norte,registro revisado
+2026-04-17,Buenavista,yuca,167,kilos,norte,lluvia
+2026-04-18,Santa Rita,leche,29,litros,norte,lluvia
+2026-04-19,La Esperanza,huevos,31,unidades,norte,normal
+2026-04-20,La Pradera,maiz,406,kilos,oriente,lluvia
+2026-04-21,El Progreso,leche,48,litros,sur,normal
+2026-04-22,La Esperanza,maiz,217,kilos,occidente,registro revisado
+2026-04-23,La Esperanza,huevos,138,unidades,occidente,registro revisado
+2026-04-24,Santa Rita,leche,25,litros,norte,lluvia
+2026-04-25,La Pradera,yuca,173,kilos,occidente,normal
+2026-04-26,El Progreso,leche,71,litros,norte,baja produccion
+2026-04-27,La Esperanza,huevos,131,unidades,sur,registro revisado
+2026-04-28,El Progreso,maiz,147,kilos,occidente,registro revisado
+2026-04-29,Buenavista,maiz,282,kilos,sur,baja produccion
+2026-04-30,El Porvenir,huevos,64,unidades,occidente,lluvia
+2026-05-01,El Porvenir,huevos,25,unidades,occidente,baja produccion
+2026-05-02,Buenavista,yuca,76,kilos,norte,baja produccion
+2026-05-03,El Porvenir,huevos,81,unidades,occidente,lluvia
+2026-05-04,Buenavista,huevos,148,unidades,sur,registro revisado
+2026-05-05,Buenavista,leche,31,litros,oriente,normal
+2026-05-06,La Pradera,leche,81,litros,norte,
+2026-05-07,Santa Rita,maiz,131,kilos,oriente,registro revisado
+2026-05-08,Santa Rita,huevos,36,unidades,sur,lluvia
+2026-05-09,La Pradera,maiz,86,kilos,norte,lluvia
+2026-05-10,Santa Rita,huevos,72,unidades,norte,baja produccion
+2026-05-11,El Porvenir,leche,67,litros,norte,lluvia
+2026-05-12,El Porvenir,maiz,0,kilos,oriente,
+2026-05-13,La Esperanza,maiz,321,kilos,occidente,baja produccion
+2026-05-14,El Progreso,huevos,64,unidades,norte,lluvia
+2026-05-15,La Esperanza,leche,65,litros,oriente,normal
+2026-05-16,El Progreso,leche,41,litros,norte,lluvia
+2026-05-17,Santa Rita,maiz,370,kilos,occidente,normal
+2026-05-18,El Progreso,leche,77,litros,norte,normal
+2026-05-19,Buenavista,maiz,158,kilos,sur,lluvia
+2026-05-20,La Pradera,leche,63,litros,norte,registro revisado
+2026-05-21,La Pradera,yuca,76,kilos,occidente,
+2026-05-22,El Progreso,yuca,235,kilos,occidente,baja produccion
+2026-05-23,La Pradera,leche,62,litros,sur,normal
+2026-05-24,El Progreso,huevos,125,unidades,norte,
+2026-05-25,El Progreso,huevos,107,unidades,norte,
+2026-05-26,La Pradera,yuca,50,kilos,sur,registro revisado
+2026-05-27,El Progreso,yuca,87,kilos,occidente,normal
+2026-05-28,La Pradera,leche,69,litros,occidente,normal
+2026-05-29,El Progreso,leche,39,litros,sur,
+2026-05-30,Santa Rita,huevos,26,unidades,norte,normal
+2026-05-31,Buenavista,leche,34,litros,oriente,
+2026-06-01,Buenavista,leche,86,litros,oriente,registro revisado
+2026-06-02,El Progreso,huevos,92,unidades,occidente,
+2026-06-03,La Esperanza,maiz,395,kilos,norte,baja produccion
+2026-06-04,Santa Rita,yuca,212,kilos,occidente,baja produccion
+2026-06-05,La Esperanza,yuca,141,kilos,oriente,
+2026-06-06,La Pradera,leche,33,litros,norte,baja produccion
+2026-06-07,La Pradera,yuca,266,kilos,occidente,baja produccion
+2026-06-08,El Progreso,yuca,48,kilos,occidente,normal
+2026-06-09,El Porvenir,maiz,122,kilos,occidente,lluvia
+2026-04-01,Buenavista,maiz,252,kilos,occidente,
+2026-04-02,La Esperanza,yuca,272,kilos,norte,baja produccion
+2026-04-03,El Progreso,yuca,152,kilos,oriente,baja produccion
+2026-04-04,El Progreso,maiz,415,kilos,sur,
+2026-04-05,La Esperanza,leche,53,litros,norte,normal
+2026-04-06,Buenavista,leche,52,litros,sur,normal
+2026-04-07,La Esperanza,huevos,146,unidades,oriente,normal
+2026-04-08,La Esperanza,leche,50,litros,occidente,normal
+2026-04-09,Santa Rita,huevos,143,unidades,occidente,lluvia
+2026-04-10,Buenavista,maiz,236,kilos,sur,lluvia
+2026-04-11,El Porvenir,maiz,168,kilos,occidente,baja produccion
+2026-04-12,La Esperanza,maiz,94,kilos,sur,lluvia
+2026-04-13,El Porvenir,huevos,43,unidades,oriente,baja produccion
+2026-04-14,La Pradera,yuca,223,kilos,oriente,registro revisado
+2026-04-15,El Progreso,yuca,108,kilos,occidente,normal
+2026-04-16,Buenavista,leche,62,litros,norte,registro revisado
+2026-04-17,Buenavista,huevos,150,unidades,occidente,
+2026-04-18,La Esperanza,maiz,202,kilos,sur,normal
+2026-04-19,El Progreso,leche,39,litros,oriente,lluvia
+2026-04-20,Santa Rita,huevos,29,unidades,occidente,lluvia
+2026-04-21,El Progreso,yuca,165,kilos,occidente,baja produccion
+2026-04-22,El Porvenir,yuca,107,kilos,oriente,registro revisado
+2026-04-23,El Porvenir,leche,70,litros,norte,lluvia
+2026-04-24,El Porvenir,huevos,58,unidades,norte,lluvia
+2026-04-25,Buenavista,maiz,94,kilos,norte,
+2026-04-26,El Progreso,maiz,284,kilos,oriente,normal
+2026-04-27,La Pradera,leche,59,litros,oriente,baja produccion
+2026-04-28,El Porvenir,yuca,244,kilos,sur,lluvia
+2026-04-29,La Esperanza,yuca,82,kilos,oriente,baja produccion
+2026-04-30,Santa Rita,leche,49,litros,norte,registro revisado
+2026-05-01,La Esperanza,yuca,206,kilos,sur,baja produccion
+2026-05-02,La Pradera,maiz,226,kilos,norte,baja produccion
+2026-05-03,La Pradera,leche,45,litros,oriente,normal
+2026-05-04,El Porvenir,yuca,131,kilos,oriente,registro revisado
+2026-05-05,Buenavista,yuca,108,kilos,norte,lluvia
+2026-05-06,Buenavista,leche,34,litros,occidente,
+2026-05-07,El Progreso,maiz,182,kilos,sur,lluvia
+2026-05-08,El Porvenir,huevos,155,unidades,sur,lluvia
+2026-05-09,El Progreso,huevos,93,unidades,norte,normal
+2026-05-10,El Progreso,yuca,258,kilos,oriente,lluvia
+2026-05-11,El Porvenir,leche,91,litros,norte,normal
+2026-05-12,La Esperanza,leche,38,litros,sur,normal
+2026-05-13,La Pradera,huevos,112,unidades,oriente,lluvia
+2026-05-14,Buenavista,maiz,171,kilos,oriente,baja produccion
+2026-05-15,El Porvenir,huevos,127,unidades,sur,
+2026-05-16,Santa Rita,huevos,59,unidades,oriente,normal
+2026-05-17,La Pradera,huevos,145,unidades,oriente,lluvia
+2026-05-18,La Pradera,maiz,298,kilos,occidente,
+2026-05-19,El Porvenir,maiz,180,kilos,occidente,
+2026-05-20,La Esperanza,huevos,157,unidades,occidente,normal
+2026-05-21,La Esperanza,maiz,317,kilos,oriente,baja produccion
+2026-05-22,La Pradera,leche,88,litros,sur,baja produccion
+2026-05-23,La Esperanza,leche,65,litros,oriente,
+2026-05-24,Buenavista,yuca,198,kilos,norte,lluvia
+2026-05-25,La Pradera,leche,52,litros,occidente,lluvia
+2026-05-26,El Porvenir,yuca,63,kilos,occidente,registro revisado
+2026-05-27,El Progreso,yuca,266,kilos,oriente,baja produccion
+2026-05-28,Buenavista,yuca,158,kilos,norte,lluvia
+2026-05-29,Santa Rita,leche,49,litros,norte,
+2026-05-30,El Porvenir,huevos,96,unidades,oriente,lluvia
+2026-05-31,El Porvenir,yuca,216,kilos,norte,registro revisado
+2026-06-01,Santa Rita,huevos,52,unidades,sur,normal
+2026-06-02,Santa Rita,huevos,95,unidades,sur,normal
+2026-06-03,Santa Rita,yuca,191,kilos,oriente,lluvia
+2026-06-04,Santa Rita,yuca,211,kilos,oriente,lluvia
+2026-06-05,La Pradera,huevos,117,unidades,norte,baja produccion
+2026-06-06,El Porvenir,yuca,265,kilos,oriente,registro revisado
+2026-06-07,Santa Rita,huevos,97,unidades,oriente,baja produccion
+2026-06-08,Buenavista,yuca,58,kilos,occidente,lluvia
+2026-06-09,La Pradera,yuca,151,kilos,sur,normal
+2026-04-01,La Esperanza,yuca,166,kilos,norte,baja produccion
+2026-04-02,La Esperanza,huevos,145,unidades,oriente,registro revisado
+2026-04-03,El Progreso,yuca,271,kilos,occidente,baja produccion
+2026-04-04,La Pradera,yuca,226,kilos,oriente,baja produccion
+2026-04-05,El Progreso,leche,43,litros,oriente,baja produccion
+2026-04-06,El Progreso,leche,82,litros,norte,registro revisado
+2026-04-07,Santa Rita,huevos,115,unidades,oriente,lluvia
+2026-04-08,El Progreso,huevos,60,unidades,occidente,baja produccion
+2026-04-09,El Porvenir,leche,57,litros,occidente,lluvia
+2026-04-10,El Porvenir,huevos,0,unidades,oriente,
+2026-04-11,El Progreso,huevos,35,unidades,occidente,normal
+2026-04-12,Buenavista,leche,82,litros,oriente,normal
+2026-04-13,El Progreso,maiz,274,kilos,occidente,registro revisado
+2026-04-14,La Esperanza,huevos,51,unidades,norte,normal
+2026-04-15,Santa Rita,yuca,115,kilos,norte,registro revisado
+2026-04-16,Santa Rita,leche,49,litros,occidente,lluvia
+2026-04-17,El Progreso,huevos,32,unidades,norte,baja produccion
+2026-04-18,El Porvenir,leche,39,litros,norte,lluvia
+2026-04-19,Buenavista,leche,41,litros,occidente,registro revisado
+2026-04-20,El Progreso,yuca,72,kilos,sur,normal
+2026-04-21,La Esperanza,leche,22,litros,norte,normal
+2026-04-22,La Pradera,huevos,22,unidades,occidente,baja produccion
+2026-04-23,La Esperanza,huevos,75,unidades,norte,normal
+2026-04-24,Buenavista,maiz,96,kilos,occidente,baja produccion
+2026-04-25,La Esperanza,maiz,370,kilos,norte,
+2026-04-26,Santa Rita,yuca,65,kilos,oriente,normal
+2026-04-27,La Esperanza,leche,43,litros,sur,lluvia
+2026-04-28,El Porvenir,maiz,300,kilos,occidente,baja produccion
+2026-04-29,Buenavista,huevos,116,unidades,oriente,registro revisado
+2026-04-30,Santa Rita,leche,40,litros,sur,
+2026-05-01,Santa Rita,huevos,85,unidades,oriente,
+2026-05-02,El Porvenir,maiz,273,kilos,norte,normal
+2026-05-03,La Pradera,huevos,127,unidades,sur,baja produccion
+2026-05-04,Buenavista,maiz,282,kilos,sur,normal
+2026-05-05,Santa Rita,yuca,88,kilos,occidente,registro revisado
+2026-05-06,La Esperanza,yuca,176,kilos,oriente,
+2026-05-07,El Progreso,huevos,108,unidades,occidente,registro revisado
+2026-05-08,La Esperanza,maiz,423,kilos,norte,baja produccion
+2026-05-09,Santa Rita,yuca,273,kilos,sur,registro revisado
+2026-05-10,El Porvenir,leche,82,litros,oriente,normal
+2026-05-11,Buenavista,huevos,108,unidades,sur,
+2026-05-12,El Porvenir,yuca,263,kilos,sur,normal
+2026-05-13,Buenavista,maiz,111,kilos,occidente,registro revisado
+2026-05-14,El Progreso,yuca,279,kilos,norte,lluvia
+2026-05-15,El Porvenir,leche,56,litros,norte,registro revisado
+2026-05-16,El Porvenir,yuca,56,kilos,oriente,registro revisado
+2026-05-17,Buenavista,yuca,98,kilos,sur,baja produccion
+2026-05-18,La Esperanza,yuca,273,kilos,sur,normal
+2026-05-19,El Porvenir,maiz,362,kilos,sur,normal
+2026-05-20,El Porvenir,huevos,89,unidades,sur,lluvia
+2026-05-21,Buenavista,maiz,269,kilos,oriente,registro revisado
+2026-05-22,El Progreso,maiz,305,kilos,sur,lluvia
+2026-05-23,Santa Rita,yuca,91,kilos,sur,
+2026-05-24,La Esperanza,huevos,104,unidades,occidente,baja produccion
+2026-05-25,Buenavista,yuca,149,kilos,oriente,baja produccion
+2026-05-26,Buenavista,maiz,310,kilos,norte,registro revisado
+2026-05-27,La Pradera,leche,54,litros,sur,lluvia
+2026-05-28,Buenavista,leche,52,litros,sur,normal
+2026-05-29,La Pradera,leche,32,litros,sur,normal
+2026-05-30,Santa Rita,huevos,55,unidades,norte,registro revisado
+2026-05-31,Buenavista,leche,30,litros,oriente,registro revisado
+2026-06-01,Buenavista,huevos,91,unidades,norte,
+2026-06-02,El Porvenir,maiz,263,kilos,sur,baja produccion
+2026-06-03,La Esperanza,yuca,70,kilos,occidente,
+2026-06-04,Buenavista,leche,51,litros,sur,registro revisado
+2026-06-05,Santa Rita,huevos,133,unidades,occidente,registro revisado
+2026-06-06,Santa Rita,yuca,220,kilos,occidente,registro revisado
+2026-06-07,El Progreso,yuca,241,kilos,sur,registro revisado
+2026-06-08,El Porvenir,maiz,176,kilos,oriente,
+2026-06-09,Santa Rita,yuca,162,kilos,occidente,normal
+2026-04-01,La Pradera,maiz,236,kilos,oriente,
+2026-04-02,La Pradera,leche,79,litros,oriente,baja produccion
+2026-04-03,El Porvenir,huevos,34,unidades,oriente,registro revisado
+2026-04-04,La Pradera,huevos,40,unidades,sur,
+2026-04-05,La Pradera,leche,24,litros,oriente,lluvia
+2026-04-06,Buenavista,huevos,83,unidades,norte,
+2026-04-07,La Esperanza,maiz,420,kilos,sur,lluvia
+2026-04-08,La Pradera,huevos,89,unidades,oriente,normal
+2026-04-09,La Esperanza,leche,22,litros,norte,normal
+2026-04-10,Santa Rita,maiz,410,kilos,norte,registro revisado
+2026-04-11,El Progreso,huevos,58,unidades,oriente,normal
+2026-04-12,La Esperanza,leche,91,litros,occidente,baja produccion
+2026-04-13,Santa Rita,yuca,121,kilos,occidente,registro revisado
+2026-04-14,Buenavista,huevos,42,unidades,oriente,normal
+2026-04-15,La Pradera,maiz,391,kilos,occidente,registro revisado
+2026-04-16,La Esperanza,huevos,138,unidades,norte,normal
+2026-04-17,La Esperanza,maiz,97,kilos,occidente,
+2026-04-18,La Esperanza,maiz,118,kilos,occidente,normal
+2026-04-19,Santa Rita,yuca,103,kilos,norte,registro revisado
+2026-04-20,La Pradera,maiz,376,kilos,sur,normal
+2026-04-21,Santa Rita,huevos,127,unidades,occidente,baja produccion
+2026-04-22,La Esperanza,leche,28,litros,occidente,baja produccion
+2026-04-23,El Porvenir,leche,62,litros,sur,
+2026-04-24,La Esperanza,leche,73,litros,sur,lluvia
+2026-04-25,El Progreso,yuca,135,kilos,oriente,lluvia
+2026-04-26,La Pradera,huevos,143,unidades,occidente,
+2026-04-27,El Porvenir,leche,27,litros,occidente,baja produccion
+2026-04-28,La Pradera,yuca,48,kilos,sur,
+2026-04-29,El Progreso,leche,85,litros,norte,registro revisado
+2026-04-30,El Progreso,yuca,96,kilos,sur,normal
+2026-05-01,Santa Rita,maiz,214,kilos,norte,lluvia
+2026-05-02,El Porvenir,maiz,377,kilos,sur,normal
+2026-05-03,Santa Rita,yuca,140,kilos,sur,lluvia
+2026-05-04,La Esperanza,huevos,90,unidades,norte,baja produccion
+2026-05-05,La Pradera,yuca,153,kilos,occidente,
+2026-05-06,Buenavista,yuca,207,kilos,sur,
+2026-05-07,El Porvenir,yuca,193,kilos,occidente,registro revisado
+2026-05-08,El Progreso,maiz,309,kilos,occidente,
+2026-05-09,La Esperanza,huevos,111,unidades,oriente,lluvia
+2026-05-10,El Progreso,huevos,48,unidades,sur,lluvia
+2026-05-11,Santa Rita,huevos,60,unidades,occidente,normal
+2026-05-12,Santa Rita,maiz,140,kilos,occidente,normal
+2026-05-13,Buenavista,huevos,30,unidades,oriente,baja produccion
+2026-05-14,El Progreso,maiz,327,kilos,sur,registro revisado
+2026-05-15,El Porvenir,huevos,154,unidades,sur,registro revisado
+2026-05-16,El Porvenir,huevos,37,unidades,sur,registro revisado
+2026-05-17,La Esperanza,leche,61,litros,occidente,baja produccion
+2026-05-18,El Porvenir,huevos,82,unidades,norte,
+2026-05-19,Santa Rita,leche,51,litros,sur,
+2026-05-20,Buenavista,huevos,67,unidades,norte,
+2026-05-21,Buenavista,yuca,211,kilos,norte,baja produccion
+2026-05-22,El Progreso,maiz,401,kilos,occidente,
+2026-05-23,El Porvenir,maiz,267,kilos,occidente,lluvia
+2026-05-24,El Progreso,maiz,381,kilos,norte,
+2026-05-25,El Porvenir,huevos,159,unidades,occidente,
+2026-05-26,El Progreso,maiz,94,kilos,norte,
+2026-05-27,El Progreso,yuca,107,kilos,occidente,baja produccion
+2026-05-28,El Porvenir,maiz,405,kilos,occidente,baja produccion
+2026-05-29,Santa Rita,maiz,228,kilos,occidente,
+2026-05-30,Santa Rita,leche,54,litros,sur,
+2026-05-31,El Progreso,maiz,212,kilos,norte,registro revisado
+2026-06-01,Buenavista,leche,34,litros,norte,baja produccion
+2026-06-02,El Progreso,leche,29,litros,norte,normal
+2026-06-03,La Pradera,leche,68,litros,occidente,
+2026-06-04,Buenavista,yuca,112,kilos,sur,baja produccion
+2026-06-05,Buenavista,yuca,78,kilos,norte,normal
+2026-06-06,El Porvenir,maiz,250,kilos,sur,normal
+2026-06-07,El Porvenir,yuca,161,kilos,oriente,normal
+2026-06-08,La Esperanza,yuca,50,kilos,occidente,baja produccion
+2026-06-09,El Porvenir,huevos,34,unidades,occidente,baja produccion
+2026-04-01,Buenavista,yuca,196,kilos,sur,
+2026-04-02,El Porvenir,leche,80,litros,occidente,registro revisado
+2026-04-03,El Porvenir,huevos,138,unidades,oriente,normal
+2026-04-04,La Esperanza,leche,86,litros,oriente,baja produccion
+2026-04-05,Santa Rita,yuca,198,kilos,norte,normal
+2026-04-06,El Porvenir,yuca,142,kilos,occidente,
+2026-04-07,Buenavista,leche,24,litros,norte,registro revisado
+2026-04-08,El Progreso,huevos,0,unidades,occidente,lluvia
+2026-04-09,El Porvenir,yuca,152,kilos,oriente,lluvia
+2026-04-10,La Pradera,huevos,107,unidades,oriente,normal
+2026-04-11,La Pradera,leche,70,litros,oriente,lluvia
+2026-04-12,El Progreso,huevos,99,unidades,sur,registro revisado
+2026-04-13,El Porvenir,yuca,99,kilos,oriente,normal
+2026-04-14,El Porvenir,leche,53,litros,norte,registro revisado
+2026-04-15,El Porvenir,yuca,189,kilos,sur,registro revisado
+2026-04-16,El Progreso,yuca,256,kilos,occidente,
+2026-04-17,Buenavista,yuca,132,kilos,occidente,registro revisado
+2026-04-18,El Progreso,maiz,282,kilos,norte,lluvia
+2026-04-19,La Esperanza,leche,23,litros,oriente,baja produccion
+2026-04-20,La Esperanza,leche,66,litros,oriente,
+2026-04-21,Santa Rita,huevos,159,unidades,sur,baja produccion
+2026-04-22,Buenavista,huevos,71,unidades,sur,baja produccion
+2026-04-23,El Progreso,huevos,130,unidades,norte,baja produccion
+2026-04-24,El Porvenir,maiz,200,kilos,occidente,baja produccion
+2026-04-25,Santa Rita,leche,72,litros,oriente,normal
+2026-04-26,La Esperanza,maiz,120,kilos,oriente,normal
+2026-04-27,Santa Rita,leche,20,litros,norte,lluvia
+2026-04-28,La Pradera,leche,79,litros,occidente,registro revisado
+2026-04-29,Buenavista,leche,73,litros,norte,
+2026-04-30,Santa Rita,yuca,52,kilos,occidente,normal
+2026-05-01,Santa Rita,huevos,69,unidades,sur,baja produccion
+2026-05-02,El Progreso,yuca,224,kilos,sur,
+2026-05-03,El Porvenir,leche,90,litros,oriente,registro revisado
+2026-05-04,El Porvenir,huevos,43,unidades,oriente,lluvia
+2026-05-05,Buenavista,leche,45,litros,norte,registro revisado
+2026-05-06,La Esperanza,leche,21,litros,norte,
+2026-05-07,Buenavista,huevos,36,unidades,oriente,lluvia
+2026-05-08,La Esperanza,yuca,201,kilos,occidente,normal
+2026-05-09,Buenavista,leche,24,litros,occidente,lluvia
+2026-05-10,La Esperanza,maiz,136,kilos,norte,baja produccion
+2026-05-11,La Esperanza,maiz,314,kilos,norte,
+2026-05-12,La Pradera,huevos,95,unidades,norte,lluvia
+2026-05-13,El Progreso,leche,67,litros,sur,baja produccion
+2026-05-14,Buenavista,yuca,213,kilos,sur,normal
+2026-05-15,El Porvenir,huevos,119,unidades,occidente,baja produccion
+2026-05-16,La Esperanza,maiz,309,kilos,norte,normal
+2026-05-17,El Progreso,yuca,49,kilos,norte,registro revisado
+2026-05-18,La Esperanza,yuca,220,kilos,sur,lluvia
+2026-05-19,Buenavista,huevos,159,unidades,sur,normal
+2026-05-20,El Porvenir,leche,43,litros,oriente,baja produccion
+2026-05-21,Santa Rita,huevos,54,unidades,sur,baja produccion
+2026-05-22,La Esperanza,maiz,313,kilos,occidente,lluvia
+2026-05-23,La Pradera,huevos,42,unidades,oriente,lluvia
+2026-05-24,La Pradera,leche,56,litros,occidente,normal
+2026-05-25,El Progreso,yuca,70,kilos,norte,registro revisado
+2026-05-26,El Porvenir,yuca,74,kilos,sur,normal
+2026-05-27,Santa Rita,maiz,357,kilos,oriente,registro revisado
+2026-05-28,El Progreso,huevos,24,unidades,norte,registro revisado
+2026-05-29,La Pradera,leche,43,litros,occidente,lluvia
+2026-05-30,El Progreso,maiz,407,kilos,sur,
+2026-05-31,La Pradera,huevos,22,unidades,occidente,baja produccion
+2026-06-01,El Progreso,huevos,160,unidades,sur,registro revisado
+2026-06-02,El Porvenir,huevos,126,unidades,sur,lluvia
+2026-06-03,La Pradera,huevos,67,unidades,oriente,registro revisado
+2026-06-04,La Esperanza,leche,34,litros,oriente,registro revisado
+2026-06-05,Santa Rita,huevos,30,unidades,occidente,registro revisado
+2026-06-06,Buenavista,yuca,140,kilos,norte,baja produccion
+2026-06-07,Buenavista,huevos,38,unidades,occidente,
+2026-06-08,El Progreso,yuca,182,kilos,sur,baja produccion
+2026-06-09,Santa Rita,leche,19,litros,sur,registro revisado
+2026-04-01,Buenavista,yuca,260,kilos,occidente,lluvia
+2026-04-02,La Esperanza,yuca,263,kilos,norte,
+2026-04-03,La Esperanza,leche,40,litros,norte,lluvia
+2026-04-04,Santa Rita,leche,88,litros,occidente,lluvia
+2026-04-05,La Esperanza,yuca,145,kilos,oriente,lluvia
+2026-04-06,El Progreso,maiz,266,kilos,norte,baja produccion
+2026-04-07,La Esperanza,maiz,402,kilos,oriente,lluvia
+2026-04-08,El Porvenir,leche,91,litros,sur,normal
+2026-04-09,La Pradera,huevos,118,unidades,sur,lluvia
+2026-04-10,La Esperanza,maiz,241,kilos,oriente,lluvia
+2026-04-11,El Progreso,huevos,98,unidades,sur,normal
+2026-04-12,El Progreso,huevos,46,unidades,norte,registro revisado
+2026-04-13,La Esperanza,yuca,65,kilos,sur,normal
+2026-04-14,Buenavista,huevos,159,unidades,sur,normal
+2026-04-15,El Progreso,yuca,205,kilos,oriente,registro revisado
+2026-04-16,El Porvenir,yuca,198,kilos,sur,lluvia
+2026-04-17,El Progreso,yuca,262,kilos,norte,baja produccion
+2026-04-18,Buenavista,yuca,50,kilos,sur,normal
+2026-04-19,Santa Rita,maiz,376,kilos,sur,normal
+2026-04-20,La Esperanza,leche,53,litros,sur,normal
+2026-04-21,La Esperanza,leche,27,litros,norte,baja produccion
+2026-04-22,La Pradera,yuca,231,kilos,oriente,lluvia
+2026-04-23,La Pradera,huevos,91,unidades,sur,normal
+2026-04-24,El Porvenir,leche,76,litros,norte,lluvia
+2026-04-25,La Esperanza,maiz,423,kilos,occidente,baja produccion
+2026-04-26,El Progreso,yuca,137,kilos,occidente,lluvia
+2026-04-27,La Esperanza,yuca,132,kilos,sur,lluvia
+2026-04-28,El Porvenir,maiz,313,kilos,sur,registro revisado
+2026-04-29,El Porvenir,leche,76,litros,sur,registro revisado
+2026-04-30,La Esperanza,leche,57,litros,oriente,registro revisado
+2026-05-01,Santa Rita,yuca,192,kilos,oriente,
+2026-05-02,Buenavista,leche,78,litros,occidente,baja produccion
+2026-05-03,La Esperanza,maiz,362,kilos,sur,registro revisado
+2026-05-04,El Porvenir,maiz,389,kilos,occidente,lluvia
+2026-05-05,La Pradera,yuca,263,kilos,sur,normal
+2026-05-06,Santa Rita,huevos,52,unidades,oriente,lluvia
+2026-05-07,La Pradera,leche,80,litros,oriente,baja produccion
+2026-05-08,El Porvenir,leche,28,litros,oriente,normal
+2026-05-09,Santa Rita,yuca,63,kilos,norte,baja produccion
+2026-05-10,La Pradera,yuca,176,kilos,oriente,
+2026-05-11,El Progreso,leche,26,litros,norte,normal
+2026-05-12,El Progreso,leche,19,litros,occidente,normal
+2026-05-13,El Porvenir,yuca,53,kilos,occidente,lluvia
+2026-05-14,El Progreso,yuca,56,kilos,occidente,lluvia
+2026-05-15,Buenavista,huevos,93,unidades,occidente,
+2026-05-16,La Esperanza,leche,65,litros,norte,normal
+2026-05-17,Buenavista,huevos,131,unidades,sur,registro revisado
+2026-05-18,El Progreso,maiz,327,kilos,occidente,lluvia
+2026-05-19,Santa Rita,leche,42,litros,sur,lluvia
+2026-05-20,La Esperanza,maiz,265,kilos,norte,normal
+2026-05-21,Buenavista,yuca,180,kilos,sur,lluvia
+2026-05-22,La Pradera,yuca,52,kilos,norte,lluvia
+2026-05-23,Buenavista,huevos,66,unidades,norte,lluvia
+2026-05-24,El Progreso,yuca,215,kilos,norte,baja produccion
+2026-05-25,La Pradera,maiz,276,kilos,occidente,normal
+2026-05-26,El Porvenir,leche,46,litros,occidente,baja produccion
+2026-05-27,La Esperanza,yuca,275,kilos,occidente,baja produccion
+2026-05-28,Santa Rita,yuca,238,kilos,norte,normal
+2026-05-29,El Progreso,leche,33,litros,sur,
+2026-05-30,Buenavista,yuca,127,kilos,oriente,baja produccion
+2026-05-31,La Esperanza,maiz,139,kilos,sur,normal
+2026-06-01,La Pradera,maiz,352,kilos,sur,baja produccion
+2026-06-02,La Pradera,maiz,134,kilos,sur,registro revisado
+2026-06-03,La Pradera,huevos,73,unidades,norte,
+2026-06-04,El Porvenir,huevos,86,unidades,occidente,lluvia
+2026-06-05,El Porvenir,yuca,101,kilos,norte,baja produccion
+2026-06-06,La Pradera,yuca,259,kilos,occidente,normal
+2026-06-07,El Porvenir,huevos,55,unidades,norte,
+2026-06-08,El Progreso,leche,50,litros,norte,lluvia
+2026-06-09,Santa Rita,leche,67,litros,oriente,registro revisado

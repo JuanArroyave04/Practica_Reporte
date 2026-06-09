@@ -1,0 +1,55 @@
+ENTREGA FINAL - REPORTE DE PRODUCCION RURAL
+================================================================
+Estudiantes: Juan Esteban Rendon Arroyave y Jeronimo Roman
+Grupo: Manana
+Fecha de entrega: 09 de junio de 2026
+Contexto: cierre tecnico de un proyecto de analisis rural con mejora continua.
+
+1. Resumen general
+----------------------------------------------------------------
+Registros totales leidos: 420
+Registros validos analizados: 417
+Registros enviados a revision: 3
+Total general de produccion validada: 56167
+Finca destacada: La Esperanza (11277)
+Producto destacado: maiz (23095)
+Zona destacada: sur (15831)
+
+2. Totales por finca
+----------------------------------------------------------------
+- La Esperanza: total 11277, registros 75, promedio 150.36
+- El Progreso: total 11096, registros 77, promedio 144.1
+- El Porvenir: total 9870, registros 74, promedio 133.38
+- Santa Rita: total 8228, registros 65, promedio 126.58
+- La Pradera: total 8096, registros 61, promedio 132.72
+- Buenavista: total 7600, registros 65, promedio 116.92
+
+3. Totales por producto
+----------------------------------------------------------------
+- maiz: total 23095, registros 86, promedio 268.55
+- yuca: total 18053, registros 116, promedio 155.63
+- huevos: total 9352, registros 109, promedio 85.8
+- leche: total 5667, registros 106, promedio 53.46
+
+4. Totales por zona
+----------------------------------------------------------------
+- sur: total 15831, registros 105, promedio 150.77
+- occidente: total 15615, registros 112, promedio 139.42
+- norte: total 12673, registros 106, promedio 119.56
+- oriente: total 12048, registros 94, promedio 128.17
+
+5. Mejoras aplicadas
+----------------------------------------------------------------
+- Se corrigio BASE_DIR para apuntar a la raiz real del proyecto.
+- Se corrigio DATA_FILE para leer data/produccion_final.csv.
+- Se uso la columna real cantidad y se validaron datos numericos.
+- Se reemplazo el filtro inexistente por una validacion real de campos obligatorios y cantidades positivas.
+- Se creo automaticamente la carpeta reportes/ antes de guardar resultados.
+- Se agregaron archivos CSV de resumen y registros para revision.
+
+6. Transferencia del aprendizaje
+- La misma ruta de trabajo puede aplicarse a inventarios escolares, control de asistencia, ventas de una tienda o seguimiento de herramientas comunitarias.
+- El aprendizaje central es que una entrega final debe ser funcional, documentada, verificable y entendible por otra persona.
+
+7. Conclusion tecnica
+- La entrega final quedo organizada porque el codigo procesa datos reales del CSV, genera resultados verificables y documenta los cambios aplicados.

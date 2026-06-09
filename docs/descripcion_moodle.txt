@@ -1,0 +1,4 @@
+Semana 16: Practica guiada en el entorno
+Tema: Entrega final, reflexion y transferencia, mejora continua a partir de retroalimentacion.
+
+Instrucciones: Descargue el ZIP, abrale en VS Code, ejecute los scripts indicados, identifique y corrija los errores intencionales, genere el reporte final, complete la bitacora, el checklist y la reflexion de transferencia. Entregue en Moodle un PDF con evidencias y/o la carpeta del proyecto corregida comprimida en ZIP.

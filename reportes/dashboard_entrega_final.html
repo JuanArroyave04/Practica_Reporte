@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Semana 16 - Entrega final</title>
+  <link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body style="--hero-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=85')">
+  <header class="hero">
+    <div>
+      <span class="badge">Semana 16 - Entrega final validada</span>
+      <h1>Reporte rural con mejora continua y transferencia del aprendizaje</h1>
+      <p>Dashboard visual generado a partir de datos reales del archivo CSV del proyecto. Resume produccion validada, registros para revision, resultados por finca y lectura tecnica para una entrega final reproducible.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="metrics">
+      <article class="card"><span>Registros validos</span><strong>417</strong><p>Entradas usadas para el analisis final.</p></article>
+      <article class="card"><span>Total general</span><strong>56167</strong><p>Suma de cantidades validadas.</p></article>
+      <article class="card"><span>Finca lider</span><strong>La Esperanza</strong><p>11277 unidades acumuladas.</p></article>
+      <article class="card"><span>Revision</span><strong>3</strong><p>Registros separados por cantidad cero o dato incompleto.</p></article>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <h2>Produccion total por finca</h2>
+        
+    <div class="bar-row">
+      <div class="bar-meta"><span>La Esperanza</span><strong>11277</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width: 100.0%"></div></div>
+    </div>
+    
+    <div class="bar-row">
+      <div class="bar-meta"><span>El Progreso</span><strong>11096</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width: 98.39%"></div></div>
+    </div>
+    
+    <div class="bar-row">
+      <div class="bar-meta"><span>El Porvenir</span><strong>9870</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width: 87.52%"></div></div>
+    </div>
+    
+    <div class="bar-row">
+      <div class="bar-meta"><span>Santa Rita</span><strong>8228</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width: 72.96%"></div></div>
+    </div>
+    
+    <div class="bar-row">
+      <div class="bar-meta"><span>La Pradera</span><strong>8096</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width: 71.79%"></div></div>
+    </div>
+    
+    <div class="bar-row">
+      <div class="bar-meta"><span>Buenavista</span><strong>7600</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width: 67.39%"></div></div>
+    </div>
+    
+      </article>
+      <article class="panel">
+        <h2>Lectura tecnica</h2>
+        <p>La finca con mayor produccion validada fue <strong>La Esperanza</strong>. El producto con mayor volumen fue <strong>maiz</strong> y la zona con mayor acumulado fue <strong>sur</strong>.</p>
+        <p>La separacion de registros para revision mejora la calidad de datos porque evita sumar cantidades no validas al resultado final.</p>
+      </article>
+    </section>
+
+    <section class="grid">
+      <article class="panel"><h2>Resumen por producto</h2><table><thead><tr><th>Producto</th><th>Registros</th><th>Total</th><th>Promedio</th></tr></thead><tbody><tr><td>maiz</td><td>86</td><td>23095</td><td>268.55</td></tr><tr><td>yuca</td><td>116</td><td>18053</td><td>155.63</td></tr><tr><td>huevos</td><td>109</td><td>9352</td><td>85.8</td></tr><tr><td>leche</td><td>106</td><td>5667</td><td>53.46</td></tr></tbody></table></article>
+      <article class="panel"><h2>Resumen por zona</h2><table><thead><tr><th>Zona</th><th>Registros</th><th>Total</th><th>Promedio</th></tr></thead><tbody><tr><td>sur</td><td>105</td><td>15831</td><td>150.77</td></tr><tr><td>occidente</td><td>112</td><td>15615</td><td>139.42</td></tr><tr><td>norte</td><td>106</td><td>12673</td><td>119.56</td></tr><tr><td>oriente</td><td>94</td><td>12048</td><td>128.17</td></tr></tbody></table></article>
+    </section>
+
+    <section class="panel" style="margin-top: 22px;">
+      <h2>Registros para revision</h2>
+      <table><thead><tr><th>Fila</th><th>Fecha</th><th>Finca</th><th>Producto</th><th>Cantidad</th></tr></thead><tbody><tr><td>43</td><td>2026-05-12</td><td>El Porvenir</td><td>maiz</td><td>0</td></tr><tr><td>151</td><td>2026-04-10</td><td>El Porvenir</td><td>huevos</td><td>0</td></tr><tr><td>289</td><td>2026-04-08</td><td>El Progreso</td><td>huevos</td><td>0</td></tr></tbody></table>
+      <div class="footer-note">Conclusion: la entrega final no solo genera un reporte; tambien evidencia validacion, trazabilidad, documentacion y transferencia del aprendizaje a nuevos contextos.</div>
+    </section>
+  </main>
+</body>
+</html>
